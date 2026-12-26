@@ -1,11 +1,6 @@
 # JAMB Chemistry & Biology Mastery
 
-A structured study repository for JAMB Chemistry and Biology preparation.
-
-## Subjects
-
-- [Chemistry](chemistry/)
-- [Biology](biology/)
+A study repository for JAMB Chemistry and Biology preparation.
 
 ## Study Resources
 
